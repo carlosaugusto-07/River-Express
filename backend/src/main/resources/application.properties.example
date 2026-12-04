@@ -1,0 +1,15 @@
+server.port=8080
+
+# Banco de dados (MySQL) - crie antes: CREATE DATABASE riverexpressdb;
+spring.datasource.url=jdbc:mysql://localhost:3306/riverexpressdb?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+spring.datasource.username=SEU_USUARIO
+spring.datasource.password=SUA_SENHA
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+
+# JWT - use uma string longa e aleatoria (ex.: openssl rand -base64 48)
+riverexpress.app.jwtSecret=TROQUE_POR_UM_SEGREDO_LONGO_E_ALEATORIO
+riverexpress.app.jwtExpirationMs=86400000

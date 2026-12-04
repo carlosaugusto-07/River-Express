@@ -1,0 +1,25 @@
+server.port=8080
+spring.application.name=riverExpressDB
+
+spring.sql.init.mode=always
+spring.jpa.defer-datasource-initialization=true
+
+spring.datasource.url=jdbc:mysql://localhost:3306/riverexpressdb?useSSL=false&allowPublicKeyRetrieval=true
+spring.datasource.username=SEU_USUARIO
+spring.datasource.password=SUA_SENHA
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+spring.jpa.open-in-view=false
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+
+jwt.expiration.ms=86400000
+
+# E-mail (recuperacao de senha) - use uma "senha de app" do Gmail
+spring.mail.host=smtp.gmail.com
+spring.mail.port=587
+spring.mail.username=SEU_EMAIL
+spring.mail.password=SUA_SENHA_DE_APP
+spring.mail.properties.mail.smtp.auth=true
+spring.mail.properties.mail.smtp.starttls.enable=true
+spring.mail.properties.mail.smtp.ssl.trust=smtp.gmail.com
